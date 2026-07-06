@@ -1,0 +1,73 @@
+{
+  "companyName": "Infinity Edgez.ai",
+  "tagline": "Turning Online Presence Into Real Leads",
+  "ownerName": "Mahesh Menariya",
+  "ownerRole": "Founder",
+  "experience": "3+ Years",
+  "foundedDate": "2023",
+  "mission": "To empower startups, local businesses and growing brands with modern websites and digital marketing that generate real leads — not vanity metrics.",
+  "vision": "To be the most trusted digital growth partner for ambitious businesses worldwide.",
+  "businessDescription": "Infinity Edgez.ai is a premium digital marketing agency helping startups, local businesses and growing brands establish a powerful online presence through modern websites, SEO, paid ads and content that converts.",
+  "companyHistory": "Founded by Mahesh Menariya, Infinity Edgez.ai started in Udaipur with a simple belief: small and growing businesses deserve the same quality of digital marketing as large brands. With 3+ years of hands-on experience across SEO, performance ads and modern web, we now serve clients across India and beyond.",
+  "futureGoals": "Expand into AI-driven marketing automation, launch our own SaaS tools for SMBs, and grow our team to serve clients globally.",
+  "officeAddress": "Udaipur, Rajasthan, India",
+  "city": "Udaipur",
+  "state": "Rajasthan",
+  "country": "India",
+  "phone": "+91 80005 42711",
+  "phoneRaw": "8000542711",
+  "email": "infinityedgez.ai@gmail.com",
+  "website": "https://infinityedgezai.site/",
+  "workingHours": "Monday to Saturday, 10:00 AM – 7:00 PM IST",
+  "businessHours": {
+    "weekdays": "Monday – Saturday: 10:00 AM – 7:00 PM IST",
+    "sunday": "Closed"
+  },
+  "services": [
+    "Website Development",
+    "SEO Optimization",
+    "Local SEO",
+    "Google Business Profile Optimization",
+    "Meta Ads",
+    "Google Ads",
+    "Social Media Marketing",
+    "Graphic Design",
+    "Brand Identity",
+    "Content Creation",
+    "Landing Pages",
+    "Website Maintenance"
+  ],
+  "pricing": {
+    "Starter": "₹14,999 — Single-page website, basic SEO, 1 month support",
+    "Business": "₹39,999 — Multi-page website, on-page SEO, GBP setup, 3 months support",
+    "Premium": "₹79,999 — Full website + SEO + Meta/Google Ads setup + 6 months support",
+    "Enterprise": "Custom — Dedicated team, advanced SEO, full-funnel ads and content"
+  },
+  "technologies": ["React", "Next.js", "Node.js", "Tailwind CSS", "WordPress", "Shopify", "Webflow"],
+  "clients": ["Local restaurants", "D2C brands", "Real estate firms", "Clinics", "Coaching businesses"],
+  "portfolio": [
+    { "name": "Brewhaus Café", "category": "Local SEO", "result": "2x bookings in 8 weeks" },
+    { "name": "Velora Clinic", "category": "Website + Meta Ads", "result": "62% lower cost-per-lead" },
+    { "name": "Kairos Realty", "category": "Lead Funnel", "result": "180+ qualified leads / month" },
+    { "name": "Pixelist Studio", "category": "Brand Identity", "result": "Full rebrand + new website" }
+  ],
+  "faq": [
+    { "q": "Do you create eCommerce websites?", "a": "Yes — we build eCommerce stores on Shopify, WooCommerce and custom stacks." },
+    { "q": "Can you manage Meta Ads?", "a": "Absolutely. We run full-funnel Meta and Google Ads campaigns optimized for leads and ROAS." },
+    { "q": "How long does development take?", "a": "Typical websites take 2–4 weeks depending on scope. Landing pages can launch in 5–7 days." },
+    { "q": "Do you provide SEO?", "a": "Yes — technical SEO, on-page, local SEO and Google Business Profile optimization are core services." },
+    { "q": "How much does a website cost?", "a": "Plans start at ₹14,999 for a single-page site. Business sites are ₹39,999 and full marketing packages from ₹79,999." },
+    { "q": "Where are you located?", "a": "We are based in Udaipur, Rajasthan, India and serve clients across India and globally." },
+    { "q": "Who founded Infinity Edgez.ai?", "a": "Infinity Edgez.ai was founded by Mahesh Menariya, who brings 3+ years of digital marketing experience." }
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com/infinityedgez.ai",
+    "linkedin": "https://linkedin.com/company/infinityedgez",
+    "twitter": "https://twitter.com/infinityedgez",
+    "youtube": "https://youtube.com/@infinityedgez"
+  },
+  "awards": ["Top Emerging Digital Agency 2024 (community pick)"],
+  "teamMembers": [
+    { "name": "Mahesh Menariya", "role": "Founder", "bio": "3+ years in digital marketing, SEO and performance ads. Leads strategy and client growth at Infinity Edgez.ai." }
+  ]
+}
